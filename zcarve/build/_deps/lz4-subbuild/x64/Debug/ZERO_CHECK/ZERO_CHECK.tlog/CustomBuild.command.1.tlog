@@ -1,0 +1,10 @@
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\65A3D04EBB5C220ECEEE9CD7C1F7A567\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/test/zcarve/build/_deps/lz4-subbuild -BD:/test/zcarve/build/_deps/lz4-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

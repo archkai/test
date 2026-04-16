@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/4e2c3893cf60299059a2ac8ebdf082e8/imgui-populate.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/23bba86664e5bab884c2079ffc4e15d9/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/909d3408bd5892189141c03fc315530a/imgui-populate-build.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/909d3408bd5892189141c03fc315530a/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/909d3408bd5892189141c03fc315530a/imgui-populate-download.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/909d3408bd5892189141c03fc315530a/imgui-populate-install.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/909d3408bd5892189141c03fc315530a/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/909d3408bd5892189141c03fc315530a/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/909d3408bd5892189141c03fc315530a/imgui-populate-test.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build/_deps/imgui-subbuild/CMakeFiles/909d3408bd5892189141c03fc315530a/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

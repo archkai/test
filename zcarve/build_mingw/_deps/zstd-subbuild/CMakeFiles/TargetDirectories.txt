@@ -1,0 +1,3 @@
+D:/test/zcarve/build_mingw/_deps/zstd-subbuild/CMakeFiles/zstd-populate.dir
+D:/test/zcarve/build_mingw/_deps/zstd-subbuild/CMakeFiles/edit_cache.dir
+D:/test/zcarve/build_mingw/_deps/zstd-subbuild/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/test/zcarve/build_temp/cmake_install.cmake",
+		"D:/test/zcarve/build_temp/_deps/lz4-build/cmake_install.cmake",
+		"D:/test/zcarve/build_temp/_deps/zstd-build/cmake_install.cmake",
+		"D:/test/zcarve/build_temp/_deps/zstd-build/lib/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

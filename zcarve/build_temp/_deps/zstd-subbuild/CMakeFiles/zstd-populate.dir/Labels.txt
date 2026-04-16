@@ -1,0 +1,14 @@
+# Target labels
+ zstd-populate
+# Source files and their labels
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/zstd-populate
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/5080bfb4639a5ac79000e66fcdc4c461/zstd-populate.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/8314d270e8f890eb1ff4a48c88835173/zstd-populate-complete.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/79c6b69a6c8ae7ba9ac31df2fbaf4f34/zstd-populate-build.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/79c6b69a6c8ae7ba9ac31df2fbaf4f34/zstd-populate-configure.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/79c6b69a6c8ae7ba9ac31df2fbaf4f34/zstd-populate-download.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/79c6b69a6c8ae7ba9ac31df2fbaf4f34/zstd-populate-install.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/79c6b69a6c8ae7ba9ac31df2fbaf4f34/zstd-populate-mkdir.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/79c6b69a6c8ae7ba9ac31df2fbaf4f34/zstd-populate-patch.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/79c6b69a6c8ae7ba9ac31df2fbaf4f34/zstd-populate-test.rule
+D:/test/zcarve/build_temp/_deps/zstd-subbuild/CMakeFiles/79c6b69a6c8ae7ba9ac31df2fbaf4f34/zstd-populate-update.rule

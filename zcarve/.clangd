@@ -1,0 +1,9 @@
+CompileFlags:
+  Add: 
+    - -std=c++20
+    - -DUNICODE
+    - -D_UNICODE
+    - -DNOMINMAX
+    - "-Id:/test/zcarve/build_v2/_deps/lz4-src/lib"
+    - "-Id:/test/zcarve/build_v2/_deps/zstd-src/lib"
+  CompilationDatabase: build_v2

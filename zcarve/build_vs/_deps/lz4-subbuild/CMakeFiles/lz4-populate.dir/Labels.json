@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/lz4-populate"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/6aa2fb79d81ab2ecbad4f65191aeecda/lz4-populate.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/00cf60b6732b581e0c5a65cd0738b444/lz4-populate-complete.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/30a474582c0cfb38b1b221e9afa9e39c/lz4-populate-build.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/30a474582c0cfb38b1b221e9afa9e39c/lz4-populate-configure.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/30a474582c0cfb38b1b221e9afa9e39c/lz4-populate-download.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/30a474582c0cfb38b1b221e9afa9e39c/lz4-populate-install.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/30a474582c0cfb38b1b221e9afa9e39c/lz4-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/30a474582c0cfb38b1b221e9afa9e39c/lz4-populate-patch.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/30a474582c0cfb38b1b221e9afa9e39c/lz4-populate-test.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/30a474582c0cfb38b1b221e9afa9e39c/lz4-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"lz4-populate"
+		],
+		"name" : "lz4-populate"
+	}
+}

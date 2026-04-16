@@ -1,0 +1,14 @@
+# Target labels
+ imgui-populate
+# Source files and their labels
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/imgui-populate
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/10ea8b101c728d705cb3a1c6e13194d8/imgui-populate.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/7cde70b7bd3b23461609d2b65ffeb98a/imgui-populate-complete.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/9173ada4e2ae1f7fe4b9f317f793a7af/imgui-populate-build.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/9173ada4e2ae1f7fe4b9f317f793a7af/imgui-populate-configure.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/9173ada4e2ae1f7fe4b9f317f793a7af/imgui-populate-download.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/9173ada4e2ae1f7fe4b9f317f793a7af/imgui-populate-install.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/9173ada4e2ae1f7fe4b9f317f793a7af/imgui-populate-mkdir.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/9173ada4e2ae1f7fe4b9f317f793a7af/imgui-populate-patch.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/9173ada4e2ae1f7fe4b9f317f793a7af/imgui-populate-test.rule
+D:/test/zcarve/build_vs/_deps/imgui-subbuild/CMakeFiles/9173ada4e2ae1f7fe4b9f317f793a7af/imgui-populate-update.rule

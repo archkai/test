@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\6dc3ee3651466da227dfdc325cf8bc23\lz4-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\6dc3ee3651466da227dfdc325cf8bc23\lz4-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\6dc3ee3651466da227dfdc325cf8bc23\lz4-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\6dc3ee3651466da227dfdc325cf8bc23\lz4-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\6dc3ee3651466da227dfdc325cf8bc23\lz4-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\6dc3ee3651466da227dfdc325cf8bc23\lz4-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\6dc3ee3651466da227dfdc325cf8bc23\lz4-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\6dc3ee3651466da227dfdc325cf8bc23\lz4-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\8ddae884d12ee6afca4ae44d2e047653\lz4-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\22cff6676a5ac29055fa29fa9ae1bd27\lz4-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\test\zcarve\build_temp\_deps\lz4-subbuild\CMakeFiles\lz4-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CA7C44B3-90FB-3518-A3ED-ACCF8E4D5778}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

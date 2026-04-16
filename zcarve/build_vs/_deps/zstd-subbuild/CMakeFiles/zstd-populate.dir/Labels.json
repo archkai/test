@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/zstd-populate"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/d7c131017416d14caedeb7e631cd4bcd/zstd-populate.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/75facd7ea3a067d1113d217b3a632378/zstd-populate-complete.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/4b242a97a2ed7f72225793b07bc8e9da/zstd-populate-build.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/4b242a97a2ed7f72225793b07bc8e9da/zstd-populate-configure.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/4b242a97a2ed7f72225793b07bc8e9da/zstd-populate-download.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/4b242a97a2ed7f72225793b07bc8e9da/zstd-populate-install.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/4b242a97a2ed7f72225793b07bc8e9da/zstd-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/4b242a97a2ed7f72225793b07bc8e9da/zstd-populate-patch.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/4b242a97a2ed7f72225793b07bc8e9da/zstd-populate-test.rule"
+		},
+		{
+			"file" : "D:/test/zcarve/build_vs/_deps/zstd-subbuild/CMakeFiles/4b242a97a2ed7f72225793b07bc8e9da/zstd-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"zstd-populate"
+		],
+		"name" : "zstd-populate"
+	}
+}

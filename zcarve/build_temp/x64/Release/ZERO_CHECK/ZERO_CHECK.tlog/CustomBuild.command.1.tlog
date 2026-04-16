@@ -1,0 +1,10 @@
+^D:\TEST\ZCARVE\BUILD_TEMP\CMAKEFILES\83DAD17E416874D0CC2D7F91368B3525\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/test/zcarve -BD:/test/zcarve/build_temp --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/test/zcarve/build_temp/ZCarve.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

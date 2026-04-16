@@ -1,0 +1,10 @@
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/test/zcarve/build/_deps/lz4-subbuild -BD:/test/zcarve/build/_deps/lz4-subbuild --check-stamp-file D:/test/zcarve/build/_deps/lz4-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

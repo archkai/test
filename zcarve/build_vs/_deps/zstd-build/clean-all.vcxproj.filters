@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\test\zcarve\build_vs\CMakeFiles\948d76c8ec3a6b38ce3a0a6780cde06c\clean-all.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_vs\_deps\zstd-src\build\cmake\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\test\zcarve\build_vs\_deps\zstd-build\CMakeFiles\clean-all" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{070550CB-2604-3F57-A067-1D6F55C0969D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

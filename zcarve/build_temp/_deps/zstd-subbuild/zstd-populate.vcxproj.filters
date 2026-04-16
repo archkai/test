@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\79c6b69a6c8ae7ba9ac31df2fbaf4f34\zstd-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\79c6b69a6c8ae7ba9ac31df2fbaf4f34\zstd-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\79c6b69a6c8ae7ba9ac31df2fbaf4f34\zstd-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\79c6b69a6c8ae7ba9ac31df2fbaf4f34\zstd-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\79c6b69a6c8ae7ba9ac31df2fbaf4f34\zstd-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\79c6b69a6c8ae7ba9ac31df2fbaf4f34\zstd-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\79c6b69a6c8ae7ba9ac31df2fbaf4f34\zstd-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\79c6b69a6c8ae7ba9ac31df2fbaf4f34\zstd-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\8314d270e8f890eb1ff4a48c88835173\zstd-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\5080bfb4639a5ac79000e66fcdc4c461\zstd-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\test\zcarve\build_temp\_deps\zstd-subbuild\CMakeFiles\zstd-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7F4FF6E4-21FF-3199-B6DC-03A544CD537E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

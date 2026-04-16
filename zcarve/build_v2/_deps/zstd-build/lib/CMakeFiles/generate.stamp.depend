@@ -1,0 +1,5 @@
+# CMake generation dependency list for this directory.
+D:/test/zcarve/build_v2/_deps/zstd-src/build/cmake/CMakeModules/JoinPaths.cmake
+D:/test/zcarve/build_v2/_deps/zstd-src/build/cmake/lib/CMakeLists.txt
+D:/test/zcarve/build_v2/_deps/zstd-src/build/cmake/lib/cmake_uninstall.cmake.in
+D:/test/zcarve/build_v2/_deps/zstd-src/lib/libzstd.pc.in

@@ -1,0 +1,16 @@
+D:/test/zcarve/build_vs/CMakeFiles/zcarve_core.dir
+D:/test/zcarve/build_vs/CMakeFiles/zcarve_cli.dir
+D:/test/zcarve/build_vs/CMakeFiles/zcarve_gui.dir
+D:/test/zcarve/build_vs/CMakeFiles/INSTALL.dir
+D:/test/zcarve/build_vs/CMakeFiles/ALL_BUILD.dir
+D:/test/zcarve/build_vs/CMakeFiles/ZERO_CHECK.dir
+D:/test/zcarve/build_vs/_deps/lz4-build/CMakeFiles/lz4_static.dir
+D:/test/zcarve/build_vs/_deps/lz4-build/CMakeFiles/INSTALL.dir
+D:/test/zcarve/build_vs/_deps/lz4-build/CMakeFiles/ALL_BUILD.dir
+D:/test/zcarve/build_vs/_deps/zstd-build/CMakeFiles/clean-all.dir
+D:/test/zcarve/build_vs/_deps/zstd-build/CMakeFiles/INSTALL.dir
+D:/test/zcarve/build_vs/_deps/zstd-build/CMakeFiles/ALL_BUILD.dir
+D:/test/zcarve/build_vs/_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir
+D:/test/zcarve/build_vs/_deps/zstd-build/lib/CMakeFiles/uninstall.dir
+D:/test/zcarve/build_vs/_deps/zstd-build/lib/CMakeFiles/INSTALL.dir
+D:/test/zcarve/build_vs/_deps/zstd-build/lib/CMakeFiles/ALL_BUILD.dir

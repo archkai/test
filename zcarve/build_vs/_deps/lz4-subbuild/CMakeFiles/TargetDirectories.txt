@@ -1,0 +1,3 @@
+D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/lz4-populate.dir
+D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/ALL_BUILD.dir
+D:/test/zcarve/build_vs/_deps/lz4-subbuild/CMakeFiles/ZERO_CHECK.dir

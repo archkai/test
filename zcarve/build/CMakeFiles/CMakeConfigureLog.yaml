@@ -1,0 +1,2175 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      生成启动时间为 2026/4/7 17:11:55。
+      节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\4.0.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)。
+      PrepareForBuild:
+        正在创建目录“Debug\\”。
+        正在创建目录“Debug\\CompilerIdCXX.tlog\\”。
+      InitializeBuildStatus:
+        正在创建“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc142.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\4.0.2\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        正在删除文件“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”。
+        正在对“Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate”执行 Touch 任务。
+      已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\4.0.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)的操作。
+      
+      已成功生成。
+          0 个警告
+          0 个错误
+      
+      已用时间 00:00:00.70
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        D:/test/zcarve/build/CMakeFiles/4.0.2/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-ep09ju"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-ep09ju"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-ep09ju'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_9ed71.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:11:56。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ep09ju\\cmTC_9ed71.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_9ed71.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ep09ju\\Debug\\”。
+          正在创建目录“cmTC_9ed71.dir\\Debug\\cmTC_9ed71.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_9ed71.dir\\Debug\\cmTC_9ed71.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_9ed71.dir\\Debug\\\\" /Fd"cmTC_9ed71.dir\\Debug\\vc142.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCXXCompilerABI.cpp"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          CMakeCXXCompilerABI.cpp
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_9ed71.dir\\Debug\\\\" /Fd"cmTC_9ed71.dir\\Debug\\vc142.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCXXCompilerABI.cpp"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ep09ju\\Debug\\cmTC_9ed71.exe" /INCREMENTAL /ILK:"cmTC_9ed71.dir\\Debug\\cmTC_9ed71.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-ep09ju/Debug/cmTC_9ed71.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-ep09ju/Debug/cmTC_9ed71.lib" /MACHINE:X64  /machine:x64 cmTC_9ed71.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_9ed71.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ep09ju\\Debug\\cmTC_9ed71.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_9ed71.dir\\Debug\\cmTC_9ed71.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_9ed71.dir\\Debug\\cmTC_9ed71.tlog\\cmTC_9ed71.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ep09ju\\cmTC_9ed71.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.45
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/VC/Tools/MSVC/14.29.30133/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:270 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/VC/Tools/MSVC/14.29.30133/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.29.30158.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:31 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      生成启动时间为 2026/4/7 17:12:36。
+      节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\4.0.2\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)。
+      PrepareForBuild:
+        正在创建目录“Debug\\”。
+        正在创建目录“Debug\\CompilerIdC.tlog\\”。
+      InitializeBuildStatus:
+        正在创建“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc142.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\4.0.2\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        正在删除文件“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”。
+        正在对“Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate”执行 Touch 任务。
+      已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\4.0.2\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)的操作。
+      
+      已成功生成。
+          0 个警告
+          0 个错误
+      
+      已用时间 00:00:00.63
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        D:/test/zcarve/build/CMakeFiles/4.0.2/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:31 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-yi1ywo"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-yi1ywo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-yi1ywo'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_bc329.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:37。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yi1ywo\\cmTC_bc329.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_bc329.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yi1ywo\\Debug\\”。
+          正在创建目录“cmTC_bc329.dir\\Debug\\cmTC_bc329.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_bc329.dir\\Debug\\cmTC_bc329.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bc329.dir\\Debug\\\\" /Fd"cmTC_bc329.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCCompilerABI.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          CMakeCCompilerABI.c
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bc329.dir\\Debug\\\\" /Fd"cmTC_bc329.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCCompilerABI.c"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yi1ywo\\Debug\\cmTC_bc329.exe" /INCREMENTAL /ILK:"cmTC_bc329.dir\\Debug\\cmTC_bc329.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-yi1ywo/Debug/cmTC_bc329.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-yi1ywo/Debug/cmTC_bc329.lib" /MACHINE:X64  /machine:x64 cmTC_bc329.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_bc329.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yi1ywo\\Debug\\cmTC_bc329.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_bc329.dir\\Debug\\cmTC_bc329.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_bc329.dir\\Debug\\cmTC_bc329.tlog\\cmTC_bc329.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yi1ywo\\cmTC_bc329.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.46
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:31 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/VC/Tools/MSVC/14.29.30133/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:270 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:31 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/VC/Tools/MSVC/14.29.30133/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.29.30158.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wall"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-3dwjn9"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-3dwjn9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wall"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-3dwjn9'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_7fe28.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:38。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3dwjn9\\cmTC_7fe28.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_7fe28.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3dwjn9\\Debug\\”。
+          正在创建目录“cmTC_7fe28.dir\\Debug\\cmTC_7fe28.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_7fe28.dir\\Debug\\cmTC_7fe28.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wall /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_7fe28.dir\\Debug\\\\" /Fd"cmTC_7fe28.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3dwjn9\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.c
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wall /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_7fe28.dir\\Debug\\\\" /Fd"cmTC_7fe28.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3dwjn9\\src.c"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3dwjn9\\Debug\\cmTC_7fe28.exe" /INCREMENTAL /ILK:"cmTC_7fe28.dir\\Debug\\cmTC_7fe28.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-3dwjn9/Debug/cmTC_7fe28.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-3dwjn9/Debug/cmTC_7fe28.lib" /MACHINE:X64  /machine:x64 cmTC_7fe28.dir\\Debug\\src.obj
+          cmTC_7fe28.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3dwjn9\\Debug\\cmTC_7fe28.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_7fe28.dir\\Debug\\cmTC_7fe28.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_7fe28.dir\\Debug\\cmTC_7fe28.tlog\\cmTC_7fe28.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3dwjn9\\cmTC_7fe28.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.44
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wextra"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-q39lxc"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-q39lxc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wextra"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-q39lxc'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_47ce2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:38。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q39lxc\\cmTC_47ce2.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_47ce2.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q39lxc\\Debug\\”。
+          正在创建目录“cmTC_47ce2.dir\\Debug\\cmTC_47ce2.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_47ce2.dir\\Debug\\cmTC_47ce2.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wextra /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_47ce2.dir\\Debug\\\\" /Fd"cmTC_47ce2.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wextra "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q39lxc\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wextra /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_47ce2.dir\\Debug\\\\" /Fd"cmTC_47ce2.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wextra "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q39lxc\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wextra” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q39lxc\\cmTC_47ce2.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q39lxc\\cmTC_47ce2.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q39lxc\\cmTC_47ce2.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wextra” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q39lxc\\cmTC_47ce2.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.31
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wundef"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-nsiqbs"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-nsiqbs"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wundef"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-nsiqbs'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_64e26.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:39。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nsiqbs\\cmTC_64e26.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_64e26.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nsiqbs\\Debug\\”。
+          正在创建目录“cmTC_64e26.dir\\Debug\\cmTC_64e26.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_64e26.dir\\Debug\\cmTC_64e26.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wundef /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_64e26.dir\\Debug\\\\" /Fd"cmTC_64e26.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wundef "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nsiqbs\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wundef /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_64e26.dir\\Debug\\\\" /Fd"cmTC_64e26.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wundef "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nsiqbs\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wundef” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nsiqbs\\cmTC_64e26.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nsiqbs\\cmTC_64e26.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nsiqbs\\cmTC_64e26.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wundef” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nsiqbs\\cmTC_64e26.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wcast_qual"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-t2lb97"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-t2lb97"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wcast_qual"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-t2lb97'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_3a3a6.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:40。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t2lb97\\cmTC_3a3a6.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_3a3a6.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t2lb97\\Debug\\”。
+          正在创建目录“cmTC_3a3a6.dir\\Debug\\cmTC_3a3a6.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_3a3a6.dir\\Debug\\cmTC_3a3a6.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wcast_qual /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_3a3a6.dir\\Debug\\\\" /Fd"cmTC_3a3a6.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wcast-qual "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t2lb97\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wcast_qual /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_3a3a6.dir\\Debug\\\\" /Fd"cmTC_3a3a6.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wcast-qual "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t2lb97\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wcast-qual” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t2lb97\\cmTC_3a3a6.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t2lb97\\cmTC_3a3a6.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t2lb97\\cmTC_3a3a6.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wcast-qual” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t2lb97\\cmTC_3a3a6.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wcast_align"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-jissbb"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-jissbb"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wcast_align"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-jissbb'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_c1a14.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:41。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jissbb\\cmTC_c1a14.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_c1a14.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jissbb\\Debug\\”。
+          正在创建目录“cmTC_c1a14.dir\\Debug\\cmTC_c1a14.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_c1a14.dir\\Debug\\cmTC_c1a14.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wcast_align /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c1a14.dir\\Debug\\\\" /Fd"cmTC_c1a14.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wcast-align "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jissbb\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wcast_align /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c1a14.dir\\Debug\\\\" /Fd"cmTC_c1a14.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wcast-align "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jissbb\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wcast-align” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jissbb\\cmTC_c1a14.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jissbb\\cmTC_c1a14.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jissbb\\cmTC_c1a14.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wcast-align” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jissbb\\cmTC_c1a14.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wshadow"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-vz37d7"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-vz37d7"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wshadow"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-vz37d7'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_265ac.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:42。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vz37d7\\cmTC_265ac.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_265ac.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vz37d7\\Debug\\”。
+          正在创建目录“cmTC_265ac.dir\\Debug\\cmTC_265ac.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_265ac.dir\\Debug\\cmTC_265ac.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wshadow /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_265ac.dir\\Debug\\\\" /Fd"cmTC_265ac.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wshadow "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vz37d7\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wshadow /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_265ac.dir\\Debug\\\\" /Fd"cmTC_265ac.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wshadow "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vz37d7\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wshadow” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vz37d7\\cmTC_265ac.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vz37d7\\cmTC_265ac.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vz37d7\\cmTC_265ac.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wshadow” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vz37d7\\cmTC_265ac.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.28
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wswitch_enum"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-5of1dk"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-5of1dk"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wswitch_enum"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-5of1dk'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_6d7aa.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:43。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5of1dk\\cmTC_6d7aa.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_6d7aa.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5of1dk\\Debug\\”。
+          正在创建目录“cmTC_6d7aa.dir\\Debug\\cmTC_6d7aa.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_6d7aa.dir\\Debug\\cmTC_6d7aa.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wswitch_enum /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_6d7aa.dir\\Debug\\\\" /Fd"cmTC_6d7aa.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wswitch-enum "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5of1dk\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wswitch_enum /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_6d7aa.dir\\Debug\\\\" /Fd"cmTC_6d7aa.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wswitch-enum "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5of1dk\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wswitch-enum” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5of1dk\\cmTC_6d7aa.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5of1dk\\cmTC_6d7aa.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5of1dk\\cmTC_6d7aa.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wswitch-enum” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5of1dk\\cmTC_6d7aa.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.28
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wdeclaration_after_statement"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-hnmtja"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-hnmtja"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wdeclaration_after_statement"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-hnmtja'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_bae3a.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:44。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hnmtja\\cmTC_bae3a.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_bae3a.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hnmtja\\Debug\\”。
+          正在创建目录“cmTC_bae3a.dir\\Debug\\cmTC_bae3a.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_bae3a.dir\\Debug\\cmTC_bae3a.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wdeclaration_after_statement /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bae3a.dir\\Debug\\\\" /Fd"cmTC_bae3a.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wdeclaration-after-statement "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hnmtja\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wdeclaration_after_statement /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bae3a.dir\\Debug\\\\" /Fd"cmTC_bae3a.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wdeclaration-after-statement "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hnmtja\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wdeclaration-after-statement” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hnmtja\\cmTC_bae3a.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hnmtja\\cmTC_bae3a.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hnmtja\\cmTC_bae3a.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wdeclaration-after-statement” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hnmtja\\cmTC_bae3a.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wstrict_prototypes"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-ywmifl"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-ywmifl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wstrict_prototypes"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-ywmifl'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_ea539.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:45。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ywmifl\\cmTC_ea539.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_ea539.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ywmifl\\Debug\\”。
+          正在创建目录“cmTC_ea539.dir\\Debug\\cmTC_ea539.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_ea539.dir\\Debug\\cmTC_ea539.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wstrict_prototypes /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_ea539.dir\\Debug\\\\" /Fd"cmTC_ea539.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wstrict-prototypes "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ywmifl\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wstrict_prototypes /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_ea539.dir\\Debug\\\\" /Fd"cmTC_ea539.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wstrict-prototypes "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ywmifl\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wstrict-prototypes” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ywmifl\\cmTC_ea539.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ywmifl\\cmTC_ea539.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ywmifl\\cmTC_ea539.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wstrict-prototypes” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ywmifl\\cmTC_ea539.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wpointer_arith"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-pcxt1j"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-pcxt1j"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wpointer_arith"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-pcxt1j'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_68094.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:46。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pcxt1j\\cmTC_68094.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_68094.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pcxt1j\\Debug\\”。
+          正在创建目录“cmTC_68094.dir\\Debug\\cmTC_68094.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_68094.dir\\Debug\\cmTC_68094.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wpointer_arith /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_68094.dir\\Debug\\\\" /Fd"cmTC_68094.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wpointer-arith "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pcxt1j\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wpointer_arith /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_68094.dir\\Debug\\\\" /Fd"cmTC_68094.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue  -Wpointer-arith "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pcxt1j\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wpointer-arith” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pcxt1j\\cmTC_68094.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pcxt1j\\cmTC_68094.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pcxt1j\\cmTC_68094.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wpointer-arith” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pcxt1j\\cmTC_68094.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_W4"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-jiu5ic"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-jiu5ic"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_W4"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-jiu5ic'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_76077.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:47。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jiu5ic\\cmTC_76077.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_76077.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jiu5ic\\Debug\\”。
+          正在创建目录“cmTC_76077.dir\\Debug\\cmTC_76077.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_76077.dir\\Debug\\cmTC_76077.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W4 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_W4 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_76077.dir\\Debug\\\\" /Fd"cmTC_76077.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jiu5ic\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.c
+          cl /c /Zi /W4 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_W4 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_76077.dir\\Debug\\\\" /Fd"cmTC_76077.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jiu5ic\\src.c"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jiu5ic\\Debug\\cmTC_76077.exe" /INCREMENTAL /ILK:"cmTC_76077.dir\\Debug\\cmTC_76077.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-jiu5ic/Debug/cmTC_76077.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-jiu5ic/Debug/cmTC_76077.lib" /MACHINE:X64  /machine:x64 cmTC_76077.dir\\Debug\\src.obj
+          cmTC_76077.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jiu5ic\\Debug\\cmTC_76077.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_76077.dir\\Debug\\cmTC_76077.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_76077.dir\\Debug\\cmTC_76077.tlog\\cmTC_76077.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jiu5ic\\cmTC_76077.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.52
+        
+      exitCode: 0
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wall"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-2bvatr"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-2bvatr"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wall"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-2bvatr'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_032ec.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:47。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2bvatr\\cmTC_032ec.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_032ec.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2bvatr\\Debug\\”。
+          正在创建目录“cmTC_032ec.dir\\Debug\\cmTC_032ec.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_032ec.dir\\Debug\\cmTC_032ec.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wall /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_032ec.dir\\Debug\\\\" /Fd"cmTC_032ec.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2bvatr\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.c
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wall /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_032ec.dir\\Debug\\\\" /Fd"cmTC_032ec.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2bvatr\\src.c"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2bvatr\\Debug\\cmTC_032ec.exe" /INCREMENTAL /ILK:"cmTC_032ec.dir\\Debug\\cmTC_032ec.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-2bvatr/Debug/cmTC_032ec.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-2bvatr/Debug/cmTC_032ec.lib" /MACHINE:X64  /machine:x64 cmTC_032ec.dir\\Debug\\src.obj
+          cmTC_032ec.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2bvatr\\Debug\\cmTC_032ec.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_032ec.dir\\Debug\\cmTC_032ec.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_032ec.dir\\Debug\\cmTC_032ec.tlog\\cmTC_032ec.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2bvatr\\cmTC_032ec.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.61
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wextra"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-7l8fr5"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-7l8fr5"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wextra"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-7l8fr5'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_41d9f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:48。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7l8fr5\\cmTC_41d9f.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_41d9f.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7l8fr5\\Debug\\”。
+          正在创建目录“cmTC_41d9f.dir\\Debug\\cmTC_41d9f.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_41d9f.dir\\Debug\\cmTC_41d9f.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wextra /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_41d9f.dir\\Debug\\\\" /Fd"cmTC_41d9f.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wextra "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7l8fr5\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wextra /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_41d9f.dir\\Debug\\\\" /Fd"cmTC_41d9f.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wextra "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7l8fr5\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wextra” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7l8fr5\\cmTC_41d9f.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7l8fr5\\cmTC_41d9f.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7l8fr5\\cmTC_41d9f.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wextra” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7l8fr5\\cmTC_41d9f.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.29
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wundef"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-13fgxy"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-13fgxy"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wundef"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-13fgxy'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_b06a2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:49。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-13fgxy\\cmTC_b06a2.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_b06a2.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-13fgxy\\Debug\\”。
+          正在创建目录“cmTC_b06a2.dir\\Debug\\cmTC_b06a2.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_b06a2.dir\\Debug\\cmTC_b06a2.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wundef /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_b06a2.dir\\Debug\\\\" /Fd"cmTC_b06a2.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wundef "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-13fgxy\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wundef /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_b06a2.dir\\Debug\\\\" /Fd"cmTC_b06a2.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wundef "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-13fgxy\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wundef” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-13fgxy\\cmTC_b06a2.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-13fgxy\\cmTC_b06a2.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-13fgxy\\cmTC_b06a2.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wundef” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-13fgxy\\cmTC_b06a2.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.29
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wcast_qual"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-m1slxm"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-m1slxm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wcast_qual"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-m1slxm'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_59500.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:50。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m1slxm\\cmTC_59500.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_59500.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m1slxm\\Debug\\”。
+          正在创建目录“cmTC_59500.dir\\Debug\\cmTC_59500.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_59500.dir\\Debug\\cmTC_59500.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wcast_qual /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_59500.dir\\Debug\\\\" /Fd"cmTC_59500.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wcast-qual "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m1slxm\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wcast_qual /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_59500.dir\\Debug\\\\" /Fd"cmTC_59500.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wcast-qual "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m1slxm\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wcast-qual” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m1slxm\\cmTC_59500.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m1slxm\\cmTC_59500.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m1slxm\\cmTC_59500.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wcast-qual” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m1slxm\\cmTC_59500.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wcast_align"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-syb97t"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-syb97t"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wcast_align"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-syb97t'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_90f84.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:51。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syb97t\\cmTC_90f84.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_90f84.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syb97t\\Debug\\”。
+          正在创建目录“cmTC_90f84.dir\\Debug\\cmTC_90f84.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_90f84.dir\\Debug\\cmTC_90f84.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wcast_align /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_90f84.dir\\Debug\\\\" /Fd"cmTC_90f84.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wcast-align "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syb97t\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wcast_align /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_90f84.dir\\Debug\\\\" /Fd"cmTC_90f84.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wcast-align "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syb97t\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wcast-align” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syb97t\\cmTC_90f84.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syb97t\\cmTC_90f84.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syb97t\\cmTC_90f84.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wcast-align” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syb97t\\cmTC_90f84.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.28
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wshadow"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-lc5hrv"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-lc5hrv"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wshadow"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-lc5hrv'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_47290.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:52。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lc5hrv\\cmTC_47290.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_47290.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lc5hrv\\Debug\\”。
+          正在创建目录“cmTC_47290.dir\\Debug\\cmTC_47290.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_47290.dir\\Debug\\cmTC_47290.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wshadow /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_47290.dir\\Debug\\\\" /Fd"cmTC_47290.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wshadow "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lc5hrv\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wshadow /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_47290.dir\\Debug\\\\" /Fd"cmTC_47290.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wshadow "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lc5hrv\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wshadow” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lc5hrv\\cmTC_47290.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lc5hrv\\cmTC_47290.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lc5hrv\\cmTC_47290.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wshadow” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lc5hrv\\cmTC_47290.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wswitch_enum"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-olx32p"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-olx32p"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wswitch_enum"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-olx32p'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_71821.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:53。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-olx32p\\cmTC_71821.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_71821.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-olx32p\\Debug\\”。
+          正在创建目录“cmTC_71821.dir\\Debug\\cmTC_71821.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_71821.dir\\Debug\\cmTC_71821.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wswitch_enum /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_71821.dir\\Debug\\\\" /Fd"cmTC_71821.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wswitch-enum "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-olx32p\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wswitch_enum /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_71821.dir\\Debug\\\\" /Fd"cmTC_71821.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wswitch-enum "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-olx32p\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wswitch-enum” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-olx32p\\cmTC_71821.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-olx32p\\cmTC_71821.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-olx32p\\cmTC_71821.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wswitch-enum” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-olx32p\\cmTC_71821.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wdeclaration_after_statement"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-9cy4dz"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-9cy4dz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wdeclaration_after_statement"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-9cy4dz'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_d471f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:54。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9cy4dz\\cmTC_d471f.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_d471f.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9cy4dz\\Debug\\”。
+          正在创建目录“cmTC_d471f.dir\\Debug\\cmTC_d471f.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_d471f.dir\\Debug\\cmTC_d471f.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wdeclaration_after_statement /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_d471f.dir\\Debug\\\\" /Fd"cmTC_d471f.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wdeclaration-after-statement "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9cy4dz\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wdeclaration_after_statement /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_d471f.dir\\Debug\\\\" /Fd"cmTC_d471f.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wdeclaration-after-statement "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9cy4dz\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wdeclaration-after-statement” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9cy4dz\\cmTC_d471f.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9cy4dz\\cmTC_d471f.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9cy4dz\\cmTC_d471f.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wdeclaration-after-statement” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9cy4dz\\cmTC_d471f.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wstrict_prototypes"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-9sooz2"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-9sooz2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wstrict_prototypes"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-9sooz2'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_4e531.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:54。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9sooz2\\cmTC_4e531.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_4e531.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9sooz2\\Debug\\”。
+          正在创建目录“cmTC_4e531.dir\\Debug\\cmTC_4e531.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_4e531.dir\\Debug\\cmTC_4e531.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wstrict_prototypes /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_4e531.dir\\Debug\\\\" /Fd"cmTC_4e531.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wstrict-prototypes "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9sooz2\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wstrict_prototypes /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_4e531.dir\\Debug\\\\" /Fd"cmTC_4e531.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wstrict-prototypes "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9sooz2\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wstrict-prototypes” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9sooz2\\cmTC_4e531.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9sooz2\\cmTC_4e531.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9sooz2\\cmTC_4e531.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wstrict-prototypes” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9sooz2\\cmTC_4e531.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_Wpointer_arith"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-fiacmk"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-fiacmk"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_Wpointer_arith"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-fiacmk'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_d04da.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:55。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fiacmk\\cmTC_d04da.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_d04da.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fiacmk\\Debug\\”。
+          正在创建目录“cmTC_d04da.dir\\Debug\\cmTC_d04da.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_d04da.dir\\Debug\\cmTC_d04da.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wpointer_arith /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_d04da.dir\\Debug\\\\" /Fd"cmTC_d04da.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wpointer-arith "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fiacmk\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /Wall /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_Wpointer_arith /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_d04da.dir\\Debug\\\\" /Fd"cmTC_d04da.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue  -Wpointer-arith "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fiacmk\\src.c"
+        cl : 命令行 error D8021: 无效的数值参数“/Wpointer-arith” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fiacmk\\cmTC_d04da.vcxproj]
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fiacmk\\cmTC_d04da.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fiacmk\\cmTC_d04da.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行 error D8021: 无效的数值参数“/Wpointer-arith” [D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fiacmk\\cmTC_d04da.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/lz4-src/build/cmake/CMakeLists.txt:181 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test CFLAG_W4"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-azwhu7"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-azwhu7"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-Wall /DWIN32 /D_WINDOWS"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CFLAG_W4"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-azwhu7'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_e171f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:12:56。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-azwhu7\\cmTC_e171f.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_e171f.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-azwhu7\\Debug\\”。
+          正在创建目录“cmTC_e171f.dir\\Debug\\cmTC_e171f.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_e171f.dir\\Debug\\cmTC_e171f.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W4 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_W4 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e171f.dir\\Debug\\\\" /Fd"cmTC_e171f.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-azwhu7\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.c
+          cl /c /Zi /W4 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CFLAG_W4 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e171f.dir\\Debug\\\\" /Fd"cmTC_e171f.dir\\Debug\\vc142.pdb" /external:W4 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-azwhu7\\src.c"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-azwhu7\\Debug\\cmTC_e171f.exe" /INCREMENTAL /ILK:"cmTC_e171f.dir\\Debug\\cmTC_e171f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-azwhu7/Debug/cmTC_e171f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-azwhu7/Debug/cmTC_e171f.lib" /MACHINE:X64  /machine:x64 cmTC_e171f.dir\\Debug\\src.obj
+          cmTC_e171f.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-azwhu7\\Debug\\cmTC_e171f.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_e171f.dir\\Debug\\cmTC_e171f.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_e171f.dir\\Debug\\cmTC_e171f.tlog\\cmTC_e171f.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-azwhu7\\cmTC_e171f.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.50
+        
+      exitCode: 0
+...
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" did not match "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 warning D9002 :忽略未知选项“--version”
+      cl: 命令行 error D8003 :缺少源文件名
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is AppleClang using "--version" did not match "(Apple (clang|LLVM) version)":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 warning D9002 :忽略未知选项“--version”
+      cl: 命令行 error D8003 :缺少源文件名
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is Clang using "--version" did not match "(clang version)":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 warning D9002 :忽略未知选项“--version”
+      cl: 命令行 error D8003 :缺少源文件名
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is ARMClang using "--version" did not match "armclang":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 warning D9002 :忽略未知选项“--version”
+      cl: 命令行 error D8003 :缺少源文件名
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is OrangeC using "--version" did not match "occ \\(OrangeC\\) Version":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 warning D9002 :忽略未知选项“--version”
+      cl: 命令行 error D8003 :缺少源文件名
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is HP using "-V" did not match "HP C":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 error D8004 :“/V”需要参数
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is Intel using "--version" did not match "(ICC)":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 warning D9002 :忽略未知选项“--version”
+      cl: 命令行 error D8003 :缺少源文件名
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is IntelLLVM using "--version" did not match "(Intel[^
+      ]+oneAPI)":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 warning D9002 :忽略未知选项“--version”
+      cl: 命令行 error D8003 :缺少源文件名
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is SunPro using "-V" did not match "Sun C":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 error D8004 :“/V”需要参数
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is XL using "-qversion" did not match "XL C":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+      cl: 命令行 warning D9002 :忽略未知选项“-qversion”
+      cl: 命令行 error D8003 :缺少源文件名
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1271 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is MSVC using "-?" matched "Microsoft":
+      用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+      版权所有(C) Microsoft Corporation。保留所有权利。
+      
+                   C/C++ 编译器选项
+      
+      
+                     -优化-
+      
+      /O1 最大优化(优选空间)                  /O2 最大优化(优选速度)
+      /Ob<n> 内联扩展(默认 n=0)               /Od 禁用优化(默认)
+      /Og 启用全局优化                        /Oi[-] 启用内部函数
+      /Os 优选代码空间                        /Ot 优选代码速度
+      /Ox 优化(优选速度)                      
+      /favor:<blend|AMD64|INTEL64|ATOM> 选择优化所针对的处理器，为以下值之一:
+        blend - 针对几种不同 x64 处理器的优化组合
+        AMD64 - 64 位 AMD 处理器                 
+        INTEL64 - Intel(R)64 架构处理器       
+      ATOM - Intel(R) Atom(TM) 处理器              
+      
+                     -代码生成-
+      
+      /Gu[-] 确保 distinct 函数具有非重复地址 /Gw[-] 分隔链接器的全局变量
+      /GF 启用只读字符串池                    /Gm[-] 启用最小重新生成
+      /Gy[-] 分隔链接器函数                   /GS[-] 启用安全检查
+      /GR[-] 启用 C++ RTTI                    /GX[-] 启用 C++ EH (与 /EHsc 相同)
+      /guard:cf[-] 启用 CFG (控制流保护)      /guard:ehcont[-] 启用 EH 继续元数据(CET)
+      /EHs 启用 C++ EH (没有 SEH 异常)        /EHa 启用 C++ EH (w/ SEH 异常)
+      /EHc 外部 "C" 默认为 nothrow            /EHr 始终生成 noexcept 运行时终止检查
+      /fp:<except[-]|fast|precise|strict> 选择浮点模型:
+        except[-] - 在生成代码时考虑浮点异常  
+        fast - "fast" 浮点模型；结果可预测性比较低
+        precise - "precise" 浮点模型；结果可预测
+        strict - "strict" 浮点模型(意味着 /fp:except)
+      即使使用 /fp:except，/Qfast_transcendentals 也生成内联内部 FP
+      /Qspectre[-] 对 CVE 2017-5753 启用缓解措施
+      /Qpar[-] 启用并行代码生成               
+      /Qpar-report:1 自动并行化诊断；指示已并行化循环
+      /Qpar-report:2 自动并行化诊断；指示未并行化循环
+      /Qvec-report:1 自动向量化诊断；指示已向量化循环
+      /Qvec-report:2 自动向量化诊断；指示未向量化循环
+      /GL[-] 启用链接时代码生成               /volatile:<iso|ms> 选择可变模型:
+          iso - Acquire/release 语义对可变访问不一定有效
+          ms - Acquire/release 语义对可变访问一定有效
+      /GA 为 Windows 应用程序进行优化         /Ge 对所有函数强制堆栈检查
+      /Gs[num] 控制堆栈检查调用               /Gh 启用 _penter 函数调用
+      /GH 启用 _pexit 函数调用                /GT 生成纤程安全 TLS 访问
+      /RTC1 启用快速检查(/RTCsu)              /RTCc 转换为较小的类型检查
+      /RTCs 堆栈帧运行时检查                  /RTCu 未初始化的局部用法检查
+      /clr[:option] 为公共语言运行时编译，其中 option 是:
+          pure : 生成仅包含 IL 的输出文件(没有本机可执行代码)
+          safe : 生成只包含 IL 的可验证输出文件
+          netcore : 生成以 .NET Core 运行时为目标的程序集
+          noAssembly : 不生成程序集           
+          nostdlib : 搜索程序集时忽略系统 .NET Framework 目录
+          nostdimport : 不隐式导入任何必需的程序集
+          initialAppDomain : 启用 Visual C++ 2002 的初始 AppDomain 行为
+          implicitKeepAlive- : 关闭 System::GC::KeepAlive(this)的隐式值
+      /fsanitize=解决启用地址消毒代码生成     
+      /homeparams 强制将传入寄存器的参数写入到堆栈中
+      /GZ 启用堆栈检查(/RTCs)                 /Gv __vectorcall 调用约定
+      /arch:<AVX|AVX2|AVX512> 最小 CPU 架构要求，以下之一:
+        AVX - 允许使用支持 AVX 的 CPU 可用的指令
+        AVX2 - 允许使用支持 AVX2 的 CPU 可用的指令
+        AVX512 - 允许使用支持 AVX-512 的 CPU 可用的指令
+      /QIntel-jcc-erratum 为 Intel JCC Erratum 启用缓解措施
+      /Qspectre-load 对加载内存的所有指令启用 spectre 缓解措施
+      /Qspectre-load-cf 对加载内存的所有控制流指令启用 spectre 缓解措施
+      /fpcvt:<IA|BC> 无符号整数转换兼容性为 FP   IA - 与 VCVTTSD2USI 指令兼容的结果
+         BC - 与 VS2017 及更低版本的编译器兼容的结果
+      
+                     -输出文件-
+      
+      /Fa[file] 命名程序集列表文件            /FA[scu] 配置程序集列表
+      /Fd[file] 命名 .PDB 文件                /Fe<file> 命名可执行文件
+      /Fm[file] 命名映射文件                  /Fo<file> 命名对象文件
+      /Fp<file> 命名预编译头文件              /Fr[file] 命名源浏览器文件
+      /FR[file] 命名扩展 .SBR 文件            /Fi[file] 命名预处理的文件
+      /Fd: <file> 命名 .PDB 文件              /Fe: <file> 命名可执行文件
+      /Fm: <file> 命名映射文件                /Fo: <file> 命名对象文件
+      /Fp: <file> 命名 .PCH 文件              /FR: <file> 命名扩展 .SBR 文件
+      /Fi: <file> 命名预处理的文件            /Ft<dir> 为 #import 生成的头文件的地址
+      /doc[file] 处理 XML 文档注释，并可选择命名 .xdc 文件
+      
+                     -预处理器-
+      
+      /AI<dir> 添加到程序集搜索路径           /FU<file> 强制使用程序集/模块 
+      /C 不抽出注释                           /D<name>{=|#}<text> 定义宏
+      /E 预处理到 stdout                      /EP 预处理到 stdout，无行号
+      /P 预处理到文件                         /Fx 将插入的代码合并到文件中
+      /FI<file> 命名强制包含文件              /U<name> 移除预定义的宏
+      /u 移除所有预定义的宏                   /I<dir> 添加到包含搜索路径
+      /X 忽略“标准位置”                     /PH 在预处理时生成 #pragma file_hash
+      /PD 打印所有宏定义                      
+      
+                      -语言-
+      
+      /std:<c++14|c++17|c++latest> C++ 标准版
+          c++14 - ISO/IEC 14882:2014 (默认值)
+          c++17 - ISO/IEC 14882:2017
+          c++latest - 最新草案标准(功能集可能会更改)
+      /permissive[-] 使某些非符合代码可编译(功能集可更改)(默认开启)
+      /Ze 启用扩展(默认)                      /Za 禁用扩展
+      /ZW 启用 WinRT 语言扩展                 /Zs 只进行语法检查
+      /Zc:arg1[,arg2] C++ 语言合规性，这里的参数可以是:
+       forScope[-]      对范围规则强制使用标准 C++
+       wchar_t[-]      wchar_t 是本机类型，不是 typedef
+        auto[-]               对 auto 强制使用新的标准 C++ 含义
+        trigraphs[-]          启用三元祖(默认关闭)
+       rvalueCast[-]     强制实施标准 C++ 显式类型转换规则
+       strictStrings[-]   禁用从字符串文本到 [char|wchar_t]*
+                              的转换(默认关闭)
+       implicitNoexcept[-]  在必需的函数上启用隐式 noexcept
+      threadSafeInit[-]   启用线程安全的本地静态初始化
+        inline[-]             如果是 COMDAT，则删除未引用的函数或数据
+                              或仅使用内部链接(默认关闭)
+        sizedDealloc[-]       启用 C++14 全局大小解除分配
+                              函数(默认开启)
+        throwingNew[-]        假设运算符 new 在故障时引发(默认关闭)
+        referenceBinding[-]   临时引用不会绑定到非常数
+                              lvalue 引用(默认关闭)
+        twoPhase-             禁用两阶段名称查找
+        ternary[-]            对条件运算符强制使用 C++11 规则(默认关闭)
+        noexceptTypes[-]      强制执行 C++17 noexcept 规则(在 C++17 或更高版本中默认开启)
+        alignedNew[-]         对动态分配的对象启用 C++17 对齐方式(默认开启)
+        hiddenFriend[-]       强制实施标准 C++ 隐藏好友规则(/permissive- 所隐含)
+        externC[-]            强制实施外部 "C" 函数的标准 C++ 规则(/permissive- 所隐含)
+        lambda[-]             使用更新的 lambda 处理器提供更好的 lambda 支持(默认为关闭)
+        tlsGuards[-]          生成 TLS 变量初始化的运行时检查(默认情况下启用)
+        zeroSizeArrayNew[-]   针对大小为零的对象数组的调用对象 new/delete (默认启用)
+      /await 启用可恢复函数扩展
+      /await:strict 启用使用早期语言版本的标准 C++20 协同例程支持
+      /constexpr:depth<N>     constexpr 评估的递归深度限制(默认值: 512)
+      /constexpr:backtrace<N> 在诊断中显示 N constexpr 评估(默认值: 10)
+      /constexpr:steps<N>     在 N 个步骤后终止 constexpr 评估(默认值: 100000)
+      /Zi 启用调试信息                        /Z7 启用旧式调试信息
+      /Zo[-] 为优化的代码生成更丰富的调试信息(默认开启)
+      /ZH:[MD5|SHA1|SHA_256] 用于计算调试信息中的文件校验和的哈希算法(默认值: MD5)
+      /Zp[n] 在 n 字节边界上包装结构          /Zl 省略 .OBJ 中的默认库名
+      /vd{0|1|2} 禁用/启用 vtordisp           /vm<x> 指向成员的指针类型
+      /std:<c11|c17> C 标准版本
+          c11 - ISO/IEC 9899:2011
+          c17 - ISO/IEC 9899:2018
+      /ZI 启用“编辑并继续”调试信息          /openmp 启用 OpenMP 2.0 语言扩展
+      /openmp:experimental 会启用 OpenMP 2.0 语言扩展并选择 OpenMP 3.0+ 语言扩展
+      使用 LLVM 运行时 /openmp:llvm OpenMP 语言扩展
+      
+                     - 杂项 -
+      
+      @<file> 选项响应文件                    /?, /help 打印此帮助消息
+      /bigobj 生成扩展的对象格式              /c 只编译，不链接
+      /errorReport:option 已弃用。请将内部编译器错误报告给 Microsoft
+          none - 不发送报告                       prompt - 提示立即发送报告
+          queue - 在下一次管理员登录时，提示发送报告(默认)
+          send - 自动发送报告                 /FC 诊断中使用完整路径名
+      /H<num> 最大外部名称长度                /J 默认 char 类型是 unsigned
+      /MP[n] 最多使用“n”个进程进行编译      /nologo 取消显示版权信息
+      /showIncludes 显示包含文件名            /Tc<source file> 将文件编译为 .c
+      /Tp<source file> 将文件编译为 .cpp      /TC 将所有文件编译为 .c
+      /TP 将所有文件编译为 .cpp               /V<string> 设置版本字符串
+      /Yc[file] 创建 .PCH 文件                /Yd 将调试信息放在每个 .OBJ 中
+      /Yl[sym] 为调试库插入 .PCH 引用         /Yu[file] 使用 .PCH 文件
+      /Y- 禁用所有 PCH 选项                   /Zm<n> 最大内存分配(默认值的百分比)
+      /FS 强制使用 MSPDBSRV.EXE               
+      /source-charset:<iana-name>|.nnnn 集源字符集
+      /execution-charset:<iana-name>|.nnnn 集执行字符集
+      /utf-8 集源和到 UTF-8 的执行字符集      
+      /validate-charset[-] 验证 UTF-8 文件是否只有合法字符
+      /fastfail[-] 启用 fast-fail 模式        /JMC[-] 启用本机“仅我的代码”
+      /presetPadding[-] 将基于堆栈的类类型的填充初始化为零
+      /volatileMetadata[-] 对易失存储器访问生成元数据
+      
+                      -链接-
+      
+      /LD 创建 .DLL                           /LDd 创建 .DLL 调试库
+      /LN 创建 .netmodule                     /F<num> 设置堆栈大小
+      /link [链接器选项和库]                  /MD 与 MSVCRT.LIB 链接
+      /MT 与 LIBCMT.LIB 链接                  /MDd 与 MSVCRTD.LIB 调试库链接
+      /MTd 与 LIBCMTD.LIB 调试库链接          
+      
+                     -代码分析-
+      
+      /analyze[-] 启用本机分析                /analyze:quiet[-] 没有对控制台的警告
+      /analyze:log<name> 对文件的警告         /analyze:autolog Log to *.pftlog
+      /analyze:autolog:ext<ext> Log to *.<ext>/analyze:autolog- 无日志文件
+      /analyze:WX- 警告不严重                 /analyze:stacksize<num> 最大堆栈帧
+      /analyze:max_paths<num> 最大路径        /analyze:only Analyze, no code gen
+      
+                                    -诊断-
+      
+      /diagnostics:<args,...> 控制诊断消息的格式:
+                   传统型 - 保留之前的格式
+                   列[-] - 打印列信息
+                   脱字号[-] - 打印列和源的指示行
+      /Wall 启用所有警告                      /w   禁用所有警告
+      /W<n> 设置警告等级(默认 n=1)            
+      /Wv:xx[.yy[.zzzzz]] 禁用在 xx.yy.zzzzz 版本后引入的警告功能
+      /WX 将警告视为错误                      /WL 启用单行诊断
+      /wd<n> 禁用警告 n                       /we<n> 将警告 n 视为错误
+      /wo<n> 发出一次警告 n                   /w<l><n> 为 n 设置警告等级 1-4
+      /external:I <path>      - 外部标头的位置
+      /external:env:<var>    - 外部标头位置的环境变量
+      /external:anglebrackets - 将所有通过 <> 包含的标头视为外部
+      /external:W<n>          - 外部标头的警告等级
+      /external:templates[-]  - 跨模板实例化链评估警告级别
+      /sdl 支持其他安全功能和警告             
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:87 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_MP"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-r7svp6"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-r7svp6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/test/zcarve/build/_deps/zstd-src/build/cmake/CMakeModules"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "C_FLAG_MP"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-r7svp6'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_ef7bd.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:13:11。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r7svp6\\cmTC_ef7bd.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_ef7bd.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r7svp6\\Debug\\”。
+          正在创建目录“cmTC_ef7bd.dir\\Debug\\cmTC_ef7bd.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_ef7bd.dir\\Debug\\cmTC_ef7bd.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /MP /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D C_FLAG_MP /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_ef7bd.dir\\Debug\\\\" /Fd"cmTC_ef7bd.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r7svp6\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.c
+          cl /c /Zi /W3 /WX- /diagnostics:column /MP /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D C_FLAG_MP /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_ef7bd.dir\\Debug\\\\" /Fd"cmTC_ef7bd.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r7svp6\\src.c"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r7svp6\\Debug\\cmTC_ef7bd.exe" /INCREMENTAL /ILK:"cmTC_ef7bd.dir\\Debug\\cmTC_ef7bd.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-r7svp6/Debug/cmTC_ef7bd.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-r7svp6/Debug/cmTC_ef7bd.lib" /MACHINE:X64  /machine:x64 cmTC_ef7bd.dir\\Debug\\src.obj
+          cmTC_ef7bd.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r7svp6\\Debug\\cmTC_ef7bd.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_ef7bd.dir\\Debug\\cmTC_ef7bd.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_ef7bd.dir\\Debug\\cmTC_ef7bd.tlog\\cmTC_ef7bd.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r7svp6\\cmTC_ef7bd.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.52
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:87 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_MP"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-arhkp9"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-arhkp9"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/test/zcarve/build/_deps/zstd-src/build/cmake/CMakeModules"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CXX_FLAG_MP"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-arhkp9'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_32cd0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:13:12。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-arhkp9\\cmTC_32cd0.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_32cd0.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-arhkp9\\Debug\\”。
+          正在创建目录“cmTC_32cd0.dir\\Debug\\cmTC_32cd0.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_32cd0.dir\\Debug\\cmTC_32cd0.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /MP /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CXX_FLAG_MP /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_32cd0.dir\\Debug\\\\" /Fd"cmTC_32cd0.dir\\Debug\\vc142.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-arhkp9\\src.cxx"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.cxx
+          cl /c /Zi /W1 /WX- /diagnostics:column /MP /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CXX_FLAG_MP /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_32cd0.dir\\Debug\\\\" /Fd"cmTC_32cd0.dir\\Debug\\vc142.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-arhkp9\\src.cxx"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-arhkp9\\Debug\\cmTC_32cd0.exe" /INCREMENTAL /ILK:"cmTC_32cd0.dir\\Debug\\cmTC_32cd0.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-arhkp9/Debug/cmTC_32cd0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-arhkp9/Debug/cmTC_32cd0.lib" /MACHINE:X64  /machine:x64 cmTC_32cd0.dir\\Debug\\src.obj
+          cmTC_32cd0.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-arhkp9\\Debug\\cmTC_32cd0.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_32cd0.dir\\Debug\\cmTC_32cd0.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_32cd0.dir\\Debug\\cmTC_32cd0.tlog\\cmTC_32cd0.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-arhkp9\\cmTC_32cd0.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.47
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:91 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_D_UNICODE"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-degi7x"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-degi7x"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3 /MP"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/test/zcarve/build/_deps/zstd-src/build/cmake/CMakeModules"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "C_FLAG_D_UNICODE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-degi7x'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_9fd1a.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:13:13。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-degi7x\\cmTC_9fd1a.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_9fd1a.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-degi7x\\Debug\\”。
+          正在创建目录“cmTC_9fd1a.dir\\Debug\\cmTC_9fd1a.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_9fd1a.dir\\Debug\\cmTC_9fd1a.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /MP /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D C_FLAG_D_UNICODE /D _UNICODE /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_9fd1a.dir\\Debug\\\\" /Fd"cmTC_9fd1a.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-degi7x\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.c
+          cl /c /Zi /W3 /WX- /diagnostics:column /MP /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D C_FLAG_D_UNICODE /D _UNICODE /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_9fd1a.dir\\Debug\\\\" /Fd"cmTC_9fd1a.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-degi7x\\src.c"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-degi7x\\Debug\\cmTC_9fd1a.exe" /INCREMENTAL /ILK:"cmTC_9fd1a.dir\\Debug\\cmTC_9fd1a.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-degi7x/Debug/cmTC_9fd1a.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-degi7x/Debug/cmTC_9fd1a.lib" /MACHINE:X64  /machine:x64 cmTC_9fd1a.dir\\Debug\\src.obj
+          cmTC_9fd1a.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-degi7x\\Debug\\cmTC_9fd1a.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_9fd1a.dir\\Debug\\cmTC_9fd1a.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_9fd1a.dir\\Debug\\cmTC_9fd1a.tlog\\cmTC_9fd1a.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-degi7x\\cmTC_9fd1a.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.47
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:91 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_D_UNICODE"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-6y9dc2"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-6y9dc2"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc /MP"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/test/zcarve/build/_deps/zstd-src/build/cmake/CMakeModules"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CXX_FLAG_D_UNICODE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-6y9dc2'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_787f3.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:13:14。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6y9dc2\\cmTC_787f3.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_787f3.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6y9dc2\\Debug\\”。
+          正在创建目录“cmTC_787f3.dir\\Debug\\cmTC_787f3.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_787f3.dir\\Debug\\cmTC_787f3.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /MP /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D CXX_FLAG_D_UNICODE /D _UNICODE /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_787f3.dir\\Debug\\\\" /Fd"cmTC_787f3.dir\\Debug\\vc142.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6y9dc2\\src.cxx"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.cxx
+          cl /c /Zi /W1 /WX- /diagnostics:column /MP /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D CXX_FLAG_D_UNICODE /D _UNICODE /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_787f3.dir\\Debug\\\\" /Fd"cmTC_787f3.dir\\Debug\\vc142.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6y9dc2\\src.cxx"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6y9dc2\\Debug\\cmTC_787f3.exe" /INCREMENTAL /ILK:"cmTC_787f3.dir\\Debug\\cmTC_787f3.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-6y9dc2/Debug/cmTC_787f3.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-6y9dc2/Debug/cmTC_787f3.lib" /MACHINE:X64  /machine:x64 cmTC_787f3.dir\\Debug\\src.obj
+          cmTC_787f3.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6y9dc2\\Debug\\cmTC_787f3.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_787f3.dir\\Debug\\cmTC_787f3.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_787f3.dir\\Debug\\cmTC_787f3.tlog\\cmTC_787f3.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6y9dc2\\cmTC_787f3.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.46
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:92 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_DUNICODE"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-pbz10r"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-pbz10r"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3 /MP /D_UNICODE"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/test/zcarve/build/_deps/zstd-src/build/cmake/CMakeModules"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "C_FLAG_DUNICODE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-pbz10r'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_87171.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:13:14。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pbz10r\\cmTC_87171.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_87171.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pbz10r\\Debug\\”。
+          正在创建目录“cmTC_87171.dir\\Debug\\cmTC_87171.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_87171.dir\\Debug\\cmTC_87171.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /MP /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _UNICODE /D C_FLAG_DUNICODE /D UNICODE /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_87171.dir\\Debug\\\\" /Fd"cmTC_87171.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pbz10r\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.c
+          cl /c /Zi /W3 /WX- /diagnostics:column /MP /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _UNICODE /D C_FLAG_DUNICODE /D UNICODE /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_87171.dir\\Debug\\\\" /Fd"cmTC_87171.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pbz10r\\src.c"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pbz10r\\Debug\\cmTC_87171.exe" /INCREMENTAL /ILK:"cmTC_87171.dir\\Debug\\cmTC_87171.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-pbz10r/Debug/cmTC_87171.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-pbz10r/Debug/cmTC_87171.lib" /MACHINE:X64  /machine:x64 cmTC_87171.dir\\Debug\\src.obj
+          cmTC_87171.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pbz10r\\Debug\\cmTC_87171.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_87171.dir\\Debug\\cmTC_87171.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_87171.dir\\Debug\\cmTC_87171.tlog\\cmTC_87171.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pbz10r\\cmTC_87171.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.43
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:92 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_DUNICODE"
+    directories:
+      source: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-8oc37n"
+      binary: "D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-8oc37n"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc /MP /D_UNICODE"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/test/zcarve/build/_deps/zstd-src/build/cmake/CMakeModules"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CXX_FLAG_DUNICODE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-8oc37n'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/MSBuild/Current/Bin/MSBuild.exe" cmTC_775d1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        用于 .NET Framework 的 Microsoft (R) 生成引擎版本 16.11.2+f32259642
+        版权所有(C) Microsoft Corporation。保留所有权利。
+        
+        生成启动时间为 2026/4/7 17:13:15。
+        节点 1 上的项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8oc37n\\cmTC_775d1.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_775d1.dir\\Debug\\”。
+          正在创建目录“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8oc37n\\Debug\\”。
+          正在创建目录“cmTC_775d1.dir\\Debug\\cmTC_775d1.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_775d1.dir\\Debug\\cmTC_775d1.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /MP /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _UNICODE /D CXX_FLAG_DUNICODE /D UNICODE /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_775d1.dir\\Debug\\\\" /Fd"cmTC_775d1.dir\\Debug\\vc142.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8oc37n\\src.cxx"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.29.30158 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          src.cxx
+          cl /c /Zi /W1 /WX- /diagnostics:column /MP /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _UNICODE /D CXX_FLAG_DUNICODE /D UNICODE /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_775d1.dir\\Debug\\\\" /Fd"cmTC_775d1.dir\\Debug\\vc142.pdb" /external:W1 /Gd /TP /errorReport:queue "D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8oc37n\\src.cxx"
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8oc37n\\Debug\\cmTC_775d1.exe" /INCREMENTAL /ILK:"cmTC_775d1.dir\\Debug\\cmTC_775d1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-8oc37n/Debug/cmTC_775d1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:/test/zcarve/build/CMakeFiles/CMakeScratch/TryCompile-8oc37n/Debug/cmTC_775d1.lib" /MACHINE:X64  /machine:x64 cmTC_775d1.dir\\Debug\\src.obj
+          cmTC_775d1.vcxproj -> D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8oc37n\\Debug\\cmTC_775d1.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_775d1.dir\\Debug\\cmTC_775d1.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_775d1.dir\\Debug\\cmTC_775d1.tlog\\cmTC_775d1.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\test\\zcarve\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8oc37n\\cmTC_775d1.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.48
+        
+      exitCode: 0
+...

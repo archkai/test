@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9A745EE9-A9EE-3059-9AE5-90C0EDF6AA73}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>libzstd_static</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\test\zcarve\build_v2\_deps\zstd-build\lib\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">libzstd_static.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">zstd_static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\test\zcarve\build_v2\_deps\zstd-build\lib\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">libzstd_static.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">zstd_static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\test\zcarve\build_v2\_deps\zstd-build\lib\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">libzstd_static.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">zstd_static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\test\zcarve\build_v2\_deps\zstd-build\lib\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">libzstd_static.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">zstd_static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_UNICODE;UNICODE;ZSTD_DISABLE_ASM;ZSTD_MULTITHREAD;ZSTD_HEAPMODE=0;_CRT_SECURE_NO_WARNINGS;NOMINMAX;XXH_NAMESPACE=ZSTD_;ZSTD_LEGACY_SUPPORT=5;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_UNICODE;UNICODE;ZSTD_DISABLE_ASM;ZSTD_MULTITHREAD;ZSTD_HEAPMODE=0;_CRT_SECURE_NO_WARNINGS;NOMINMAX;XXH_NAMESPACE=ZSTD_;ZSTD_LEGACY_SUPPORT=5;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_UNICODE;UNICODE;NDEBUG;ZSTD_DISABLE_ASM;ZSTD_MULTITHREAD;ZSTD_HEAPMODE=0;_CRT_SECURE_NO_WARNINGS;NOMINMAX;XXH_NAMESPACE=ZSTD_;ZSTD_LEGACY_SUPPORT=5;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_UNICODE;UNICODE;NDEBUG;ZSTD_DISABLE_ASM;ZSTD_MULTITHREAD;ZSTD_HEAPMODE=0;_CRT_SECURE_NO_WARNINGS;NOMINMAX;XXH_NAMESPACE=ZSTD_;ZSTD_LEGACY_SUPPORT=5;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_UNICODE;UNICODE;NDEBUG;ZSTD_DISABLE_ASM;ZSTD_MULTITHREAD;ZSTD_HEAPMODE=0;_CRT_SECURE_NO_WARNINGS;NOMINMAX;XXH_NAMESPACE=ZSTD_;ZSTD_LEGACY_SUPPORT=5;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_UNICODE;UNICODE;NDEBUG;ZSTD_DISABLE_ASM;ZSTD_MULTITHREAD;ZSTD_HEAPMODE=0;_CRT_SECURE_NO_WARNINGS;NOMINMAX;XXH_NAMESPACE=ZSTD_;ZSTD_LEGACY_SUPPORT=5;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_UNICODE;UNICODE;NDEBUG;ZSTD_DISABLE_ASM;ZSTD_MULTITHREAD;ZSTD_HEAPMODE=0;_CRT_SECURE_NO_WARNINGS;NOMINMAX;XXH_NAMESPACE=ZSTD_;ZSTD_LEGACY_SUPPORT=5;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_UNICODE;UNICODE;NDEBUG;ZSTD_DISABLE_ASM;ZSTD_MULTITHREAD;ZSTD_HEAPMODE=0;_CRT_SECURE_NO_WARNINGS;NOMINMAX;XXH_NAMESPACE=ZSTD_;ZSTD_LEGACY_SUPPORT=5;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\test\zcarve\build_v2\_deps\zstd-build\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\common;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\..\..\lib\legacy;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/test/zcarve/build_v2/_deps/zstd-src/build/cmake/lib/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/test/zcarve -BD:/test/zcarve/build_v2 --check-stamp-file D:/test/zcarve/build_v2/_deps/zstd-build/lib/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\CMakeModules\JoinPaths.cmake;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib\cmake_uninstall.cmake.in;D:\test\zcarve\build_v2\_deps\zstd-src\lib\libzstd.pc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\test\zcarve\build_v2\_deps\zstd-build\lib\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/test/zcarve/build_v2/_deps/zstd-src/build/cmake/lib/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/test/zcarve -BD:/test/zcarve/build_v2 --check-stamp-file D:/test/zcarve/build_v2/_deps/zstd-build/lib/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\CMakeModules\JoinPaths.cmake;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib\cmake_uninstall.cmake.in;D:\test\zcarve\build_v2\_deps\zstd-src\lib\libzstd.pc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\test\zcarve\build_v2\_deps\zstd-build\lib\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/test/zcarve/build_v2/_deps/zstd-src/build/cmake/lib/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/test/zcarve -BD:/test/zcarve/build_v2 --check-stamp-file D:/test/zcarve/build_v2/_deps/zstd-build/lib/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\CMakeModules\JoinPaths.cmake;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib\cmake_uninstall.cmake.in;D:\test\zcarve\build_v2\_deps\zstd-src\lib\libzstd.pc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\test\zcarve\build_v2\_deps\zstd-build\lib\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/test/zcarve/build_v2/_deps/zstd-src/build/cmake/lib/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/test/zcarve -BD:/test/zcarve/build_v2 --check-stamp-file D:/test/zcarve/build_v2/_deps/zstd-build/lib/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\CMakeModules\JoinPaths.cmake;D:\test\zcarve\build_v2\_deps\zstd-src\build\cmake\lib\cmake_uninstall.cmake.in;D:\test\zcarve\build_v2\_deps\zstd-src\lib\libzstd.pc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\test\zcarve\build_v2\_deps\zstd-build\lib\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\debug.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\entropy_common.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\error_private.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\fse_decompress.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\pool.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\threading.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\xxhash.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\zstd_common.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\fse_compress.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\hist.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\huf_compress.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_compress.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_compress_literals.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_compress_sequences.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_compress_superblock.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_double_fast.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_fast.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_lazy.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_ldm.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_opt.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstdmt_compress.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\decompress\huf_decompress.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\decompress\zstd_ddict.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\decompress\zstd_decompress.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\decompress\zstd_decompress_block.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\dictBuilder\cover.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\dictBuilder\divsufsort.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\dictBuilder\fastcover.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\dictBuilder\zdict.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v01.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v02.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v03.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v04.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v05.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v06.c" />
+    <ClCompile Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v07.c" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\zstd.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\allocations.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\bits.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\bitstream.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\compiler.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\cpu.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\debug.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\error_private.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\fse.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\huf.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\mem.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\pool.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\portability_macros.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\threading.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\xxhash.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\zstd_deps.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\zstd_internal.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\common\zstd_trace.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\clevels.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\hist.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_compress_internal.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_compress_literals.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_compress_sequences.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_compress_superblock.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_cwksp.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_double_fast.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_fast.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_lazy.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_ldm.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_ldm_geartab.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstd_opt.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\compress\zstdmt_compress.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\decompress\zstd_ddict.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\decompress\zstd_decompress_block.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\decompress\zstd_decompress_internal.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\dictBuilder\cover.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\dictBuilder\divsufsort.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_legacy.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v01.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v02.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v03.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v04.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v05.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v06.h" />
+    <ClInclude Include="D:\test\zcarve\build_v2\_deps\zstd-src\lib\legacy\zstd_v07.h" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\test\zcarve\build_v2\ZERO_CHECK.vcxproj">
+      <Project>{C098216C-81F5-3DAB-957F-9ADC8B9BDD5D}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

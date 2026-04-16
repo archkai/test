@@ -1,0 +1,150 @@
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\F6538895347209B05626CF52B6F980EF\LZ4-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/tmp/lz4-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/src/lz4-populate-stamp/Debug/lz4-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\F6538895347209B05626CF52B6F980EF\LZ4-POPULATE-DOWNLOAD.RULE
+setlocal
+cd D:\test\zcarve\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/tmp/lz4-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/src/lz4-populate-stamp/Debug/lz4-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\F6538895347209B05626CF52B6F980EF\LZ4-POPULATE-UPDATE.RULE
+setlocal
+cd D:\test\zcarve\build\_deps\lz4-src
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/tmp/lz4-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\F6538895347209B05626CF52B6F980EF\LZ4-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/src/lz4-populate-stamp/Debug/lz4-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\F6538895347209B05626CF52B6F980EF\LZ4-POPULATE-CONFIGURE.RULE
+setlocal
+cd D:\test\zcarve\build\_deps\lz4-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/src/lz4-populate-stamp/Debug/lz4-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\F6538895347209B05626CF52B6F980EF\LZ4-POPULATE-BUILD.RULE
+setlocal
+cd D:\test\zcarve\build\_deps\lz4-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/src/lz4-populate-stamp/Debug/lz4-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\F6538895347209B05626CF52B6F980EF\LZ4-POPULATE-INSTALL.RULE
+setlocal
+cd D:\test\zcarve\build\_deps\lz4-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/src/lz4-populate-stamp/Debug/lz4-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\F6538895347209B05626CF52B6F980EF\LZ4-POPULATE-TEST.RULE
+setlocal
+cd D:\test\zcarve\build\_deps\lz4-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/src/lz4-populate-stamp/Debug/lz4-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\519A4AD99CE476070F6B54F6070380BE\LZ4-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/test/zcarve/build/_deps/lz4-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/CMakeFiles/Debug/lz4-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/test/zcarve/build/_deps/lz4-subbuild/lz4-populate-prefix/src/lz4-populate-stamp/Debug/lz4-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKEFILES\65A3D04EBB5C220ECEEE9CD7C1F7A567\LZ4-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\TEST\ZCARVE\BUILD\_DEPS\LZ4-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/test/zcarve/build/_deps/lz4-subbuild -BD:/test/zcarve/build/_deps/lz4-subbuild --check-stamp-file D:/test/zcarve/build/_deps/lz4-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

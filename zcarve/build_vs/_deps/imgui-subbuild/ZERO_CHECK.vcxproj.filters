@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\test\zcarve\build_vs\_deps\imgui-subbuild\CMakeFiles\10ea8b101c728d705cb3a1c6e13194d8\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C40E3553-BC6C-3044-B465-23312A15AC1C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

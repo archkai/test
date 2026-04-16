@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/test/zcarve/build_vs/_deps/zstd-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
